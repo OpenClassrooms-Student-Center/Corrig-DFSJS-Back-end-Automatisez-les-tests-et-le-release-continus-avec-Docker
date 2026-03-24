@@ -15,6 +15,9 @@ npm-debug.log*
 # Test coverage
 coverage/
 
+# Test results
+test-results/
+
 # IDE
 .vscode/
 .idea/

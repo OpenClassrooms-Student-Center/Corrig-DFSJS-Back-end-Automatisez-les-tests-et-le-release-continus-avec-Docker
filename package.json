@@ -51,7 +51,11 @@
     "ts-jest": "^29.2.5",
     "ts-loader": "^9.5.1",
     "ts-node": "^10.9.2",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "jest-junit": "^16.0.0",
+    "semantic-release": "^24.0.0",
+    "@semantic-release/github": "^11.0.0",
+    "@semantic-release/gitlab": "^13.0.0"
   },
   "engines": {
     "node": ">=22.0.0"
